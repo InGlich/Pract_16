@@ -50,7 +50,7 @@
 
 ![Блок-схема](scheme_DZ.png)
 
-Редактируемая схема: [scheme_DZ.drawio](scheme_DZ.drawio). Векторная версия: [scheme_DZ.svg](scheme_DZ.svg).
+Редактируемая схема: [scheme_DZ.drawio](scheme_DZ.drawio).
 
 ## 2. Реализация программы
 
